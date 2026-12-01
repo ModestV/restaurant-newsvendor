@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "yaz": {
+      "name": "yaz.csv",
+      "sha256": "15b7addae2e300a99775aa9e8711c0a7cec13d9092154f027f2fc72490f0f43e"
+    },
+    "sandwich": {
+      "name": "sandwich2.csv",
+      "sha256": "8f7ab0a3825ce471b5b5337abef6d2153cfee3f4216ddb0bd04dc2f93cba91c7"
+    },
+    "synthetic": {
+      "name": "synthetic_yaz.csv",
+      "sha256": "a4b241a0c012dd0148258d00e20c5b83174e1ee04775abdde79110591a17ea36"
+    },
+    "example": {
+      "name": "example_baselines_synthetic_yaz.csv",
+      "sha256": "b68c20439f65d16c200623de858fd9b64db47edfc3ca7b73970383c3415ec99c"
+    }
+  },
+  "simulation_cutoff": "2015-06-08",
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "cap_percentiles": [
+    60,
+    80,
+    100
+  ],
+  "costs_under_over": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8"
+}
